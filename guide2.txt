@@ -1,0 +1,15 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of queens: 4
+
+Output:
+Solution:
+0 0 1 0
+1 0 0 0
+0 0 0 1
+0 1 0 0
